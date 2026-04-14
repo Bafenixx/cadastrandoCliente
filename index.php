@@ -10,9 +10,9 @@
 <body>
     <h1>Bem-Vindo!</h1>
     <h3> Escolha uma das opções abaixo: </h3>
-    <a href="telas/cadastrar.php" type="button" class="btn btn-primary">Cadastrar</a>
-    <button type="button" class="btn btn-primary">Consultar</button>
-    <button type="button" class="btn btn-primary">Atualizar</button>
-    <button type="button" class="btn btn-primary">Excluir</button>
+    <a href="telas/cadastrar.php" class="btn btn-primary">Cadastrar</a>
+    <a href="telas/consultar.php" class="btn btn-primary">Consultar</a>
+    <a href="telas/atualizar.php" class="btn btn-primary">Atualizar</a>
+    <a href="telas/excluir.php" class="btn btn-primary">Excluir</a>
 </body>
 </html>
